@@ -19,30 +19,40 @@ This tool relies heavily on file metadata (ID3 tags, FLAC tags, etc.). **Please 
 
 ---
 
-## 🛠️ Requirements
-
-Before running the script, make sure you have **Python 3.6 or higher** installed.
-
-Then, install the necessary dependencies by running this command in your terminal or command prompt:
-
-```bash
-pip install mutagen Pillow requests
-```
-
----
-
 ## 🚀 How to Use
 
-1. **Run the script:**
+### Method 1: The Easy Way (Windows `.exe`)
+You don't need to install Python. Just download and run!
+1. Go to the **[Releases](../../releases/latest)** page on the right side of this repository.
+2. Download `music_manager.exe`.
+3. Double-click the `.exe` file to open the UI. 
+*(Note: Windows Defender might show a warning for unverified downloaded executables. Just click "More info" and "Run anyway".)*
+
+### Method 2: For Developers (Run from Source)
+If you prefer running the Python script directly:
+1. Make sure you have **Python 3.6+** installed.
+2. Install the required dependencies:
+   ```bash
+   pip install mutagen Pillow requests
+   ```
+3. Run the script:
    ```bash
    python music_manager.py
    ```
-2. **Select Root Folder:** Choose your music library directory.
-3. **Configure Actions:**
+
+---
+
+## 🎮 Inside the App
+
+1. **Select Root Folder:** Choose your music library directory.
+2. **Configure Actions:**
    * **Step 1:** Organize files into clean folders based on tags.
-   * **Step 2:** Download `Folder.jpg` from iTunes (Choose your region and download mode).
+   * **Step 2:** Download `Folder.jpg` from iTunes. You can set the target region (ISO code) and choose from 3 download modes:
+      * **Fill (Skip if exists):** Only downloads covers for albums that have no `Folder.jpg`. The fastest way to patch up your library.
+      * **Clean (Overwrite all):** Forces a fresh download from iTunes for every album, replacing any existing covers. Great for a full standardization.
+      * **Upgrade (Better quality):** Compares the existing cover with the iTunes version. It only overwrites if the newly downloaded file is larger in size (which generally indicates higher resolution/quality).
    * **Step 3:** Perform smart embedding into audio files.
-4. **Click Start:** Monitor the real-time progress in the log box.
+3. **Click Start:** Monitor the real-time progress in the log box.
 
 ---
 
