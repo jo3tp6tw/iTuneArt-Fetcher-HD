@@ -21,7 +21,9 @@ This tool relies heavily on file metadata (ID3 tags, FLAC tags, etc.). **Please 
 
 ## 🛠️ Requirements
 
-Before running the script, install the necessary dependencies:
+Before running the script, make sure you have **Python 3.6 or higher** installed.
+
+Then, install the necessary dependencies by running this command in your terminal or command prompt:
 
 ```bash
 pip install mutagen Pillow requests
